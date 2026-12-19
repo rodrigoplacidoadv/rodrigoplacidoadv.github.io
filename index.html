@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodrigo Plácido | Advogado | OAB/RJ 271.636</title>
+<meta name="description" content="Rodrigo Plácido, advogado inscrito na OAB/RJ sob o nº 271.636. Atuação em Direito Cível, Direito do Trabalho e Direito Registral, com atendimento online.">
+<meta property="og:title" content="Rodrigo Plácido | Advogado | OAB/RJ 271.636">
+<meta property="og:description" content="Direito Cível, Direito do Trabalho e Direito Registral. Rio de Janeiro, com atendimento online.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230e0e10'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%23b08d3c'%3ERP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0e0e10;
+    --muted:#52555c;
+    --paper:#ffffff;
+    --gold:#b08d3c;
+    --gold-deep:#7d6122;
+    --sky:#eaf3fb;
+    --sky-strong:#a9cdec;
+    --line:#e6e8ec;
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65;font-size:17px}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--serif);font-size:19px;letter-spacing:.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+  .mono{width:30px;height:30px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:13px;letter-spacing:.04em}
+  nav{display:flex;gap:26px}
+  nav a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--muted);padding:6px 0;border-bottom:1px solid transparent}
+  nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+
+  /* Hero */
+  .hero{padding:84px 0 76px;background:linear-gradient(180deg,#fff 0%,var(--sky) 100%)}
+  .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+  .eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 20px;display:flex;align-items:center;gap:14px}
+  .eyebrow::before{content:"";width:36px;height:1px;background:var(--gold)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.2vw,68px);line-height:1.04;margin:0 0 14px;letter-spacing:-.01em}
+  .role{font-size:15px;letter-spacing:.06em;color:var(--muted);margin:0 0 26px}
+  .lead{font-size:19px;max-width:30em;margin:0 0 34px;color:#24262b}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:14px 26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s}
+  .btn.solid{background:var(--ink);color:#fff}
+  .btn.solid:hover{background:var(--gold-deep);border-color:var(--gold-deep)}
+  .btn.ghost:hover{background:var(--ink);color:#fff}
+  .facts{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px 30px 14px;box-shadow:0 18px 40px -28px rgba(14,14,16,.35)}
+  .facts dl{margin:0}
+  .facts div{padding:0 0 18px}
+  .facts dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:2px}
+  .facts dd{margin:0;font-family:var(--serif);font-size:20px}
+
+  /* Sections */
+  section{padding:84px 0}
+  .kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 12px}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.15;margin:0 0 28px}
+  .rule{width:56px;height:2px;background:var(--gold);border:0;margin:0 0 34px}
+
+  .about{display:grid;grid-template-columns:1.4fr 1fr;gap:64px}
+  .about p{margin:0 0 18px;color:#2b2d33}
+  .about aside{border-left:1px solid var(--line);padding-left:36px}
+  .about aside dl{margin:0}
+  .about aside dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep)}
+  .about aside dd{margin:2px 0 20px;font-family:var(--serif);font-size:19px}
+
+  .areas{background:#fff;border-top:1px solid var(--line)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{border:1px solid var(--line);padding:34px 30px 36px;position:relative;background:#fff;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .num{font-family:var(--serif);font-size:15px;color:var(--gold-deep);letter-spacing:.1em}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:25px;margin:14px 0 12px;line-height:1.2}
+  .card p{margin:0;color:var(--muted);font-size:16px}
+
+  .growth{background:var(--sky)}
+  .growth p.intro{max-width:36em;margin:0 0 30px;color:#24262b}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}
+  .chips li{background:#fff;border:1px solid var(--sky-strong);padding:11px 20px;font-size:14px;letter-spacing:.06em}
+  .chips li::before{content:"";display:inline-block;width:6px;height:6px;background:var(--gold);margin-right:12px;transform:rotate(45deg);vertical-align:middle}
+
+  .contact{background:var(--ink);color:#fff}
+  .contact .kicker{color:var(--gold)}
+  .contact h2{color:#fff}
+  .contact p.intro{color:#c9ccd3;max-width:34em;margin:0 0 38px}
+  .channels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .channel{border:1px solid #2c2e34;padding:26px 26px 28px;text-decoration:none;display:block;transition:border-color .2s}
+  a.channel:hover{border-color:var(--gold)}
+  .channel small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .channel span{font-family:var(--serif);font-size:19px;word-break:break-word}
+
+  footer{background:#08080a;color:#9a9ea8;padding:34px 0 40px;font-size:13px;line-height:1.7}
+  footer strong{color:#fff;font-weight:400;font-family:var(--serif);font-size:16px}
+  footer p{margin:6px 0 0;max-width:62em}
+
+  @media (max-width:860px){
+    .hero{padding:56px 0 52px}
+    .hero-grid,.about{grid-template-columns:1fr;gap:36px}
+    .about aside{border-left:0;border-top:1px solid var(--line);padding:28px 0 0}
+    .cards,.channels{grid-template-columns:1fr}
+    section{padding:60px 0}
+  }
+  @media (max-width:520px){
+    body{font-size:16px}
+    .wrap{padding:0 20px}
+    nav{gap:16px}
+    nav a{font-size:11px;letter-spacing:.1em}
+    .brand{font-size:17px}
+    .lead{font-size:17px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Rodrigo Plácido, início">
+      <span class="mono" aria-hidden="true">RP</span>
+      <span>Rodrigo Plácido</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Advocacia · Rio de Janeiro</p>
+        <h1>Rodrigo Plácido</h1>
+        <p class="role">Advogado · OAB/RJ 271.636</p>
+        <p class="lead">Atuação em Direito Cível, Direito do Trabalho e Direito Registral, com atendimento online.</p>
+        <div class="actions">
+          <a class="btn solid" href="#contato">Contato</a>
+          <a class="btn ghost" href="#areas">Áreas de atuação</a>
+        </div>
+      </div>
+      <div class="facts">
+        <dl>
+          <div><dt>Inscrição</dt><dd>OAB/RJ nº 271.636</dd></div>
+          <div><dt>Base</dt><dd>Rio de Janeiro, RJ</dd></div>
+          <div><dt>Atendimento</dt><dd>Online</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <div class="wrap about">
+      <div>
+        <p class="kicker">Sobre</p>
+        <h2>Advocacia com rigor técnico e atenção ao detalhe.</h2>
+        <hr class="rule">
+        <p>Sou advogado inscrito na OAB/RJ sob o nº 271.636 e formado em Direito pelo Ibmec. Minha experiência abrange a advocacia cível generalista, o Direito do Trabalho e o Direito Registral, com atuação em ações judiciais de retificação de registro civil.</p>
+        <p>Mantenho um processo contínuo de capacitação em áreas complementares, como Direito Empresarial, Direito Médico, controladoria jurídica e compliance, para ampliar a visão estratégica e preventiva da prática jurídica.</p>
+      </div>
+      <aside>
+        <dl>
+          <dt>Formação</dt><dd>Direito, Ibmec</dd>
+          <dt>Inscrição</dt><dd>OAB/RJ 271.636</dd>
+          <dt>Localização</dt><dd>Rio de Janeiro, RJ</dd>
+          <dt>Atendimento</dt><dd>Online</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="areas" class="areas">
+    <div class="wrap">
+      <p class="kicker">Áreas de atuação</p>
+      <h2>Onde atuo.</h2>
+      <hr class="rule">
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Direito Cível</h3>
+          <p>Atuação cível generalista, em demandas de natureza privada, acompanhando o processo em suas diversas fases.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Direito do Trabalho</h3>
+          <p>Atuação em demandas decorrentes das relações de trabalho, em observância à legislação trabalhista vigente.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Direito Registral</h3>
+          <p>Ações judiciais de retificação de registro civil, como a correção de erros materiais e a atualização de dados em assentos do registro civil.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="growth">
+    <div class="wrap">
+      <p class="kicker">Aprimoramento</p>
+      <h2>Em constante capacitação.</h2>
+      <hr class="rule">
+      <p class="intro">Áreas em que me dedico atualmente a estudo e aperfeiçoamento profissional:</p>
+      <ul class="chips">
+        <li>Direito Empresarial</li>
+        <li>Direito Médico</li>
+        <li>Controladoria Jurídica</li>
+        <li>Compliance</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="wrap">
+      <p class="kicker">Contato</p>
+      <h2>Canais de contato.</h2>
+      <hr class="rule">
+      <p class="intro">Para informações, utilize um dos canais abaixo. O atendimento é realizado online.</p>
+      <div class="channels">
+        <a class="channel" href="mailto:rodrigoplacido@protonmail.com">
+          <small>E-mail</small>
+          <span>rodrigoplacido@protonmail.com</span>
+        </a>
+        <a class="channel" href="https://wa.me/5521971025963" target="_blank" rel="noopener">
+          <small>WhatsApp</small>
+          <span>(21) 97102-5963</span>
+        </a>
+        <div class="channel">
+          <small>Localização</small>
+          <span>Rio de Janeiro, RJ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Rodrigo Plácido · Advogado · OAB/RJ 271.636</strong>
+    <p>Conteúdo de caráter exclusivamente informativo, em observância ao Provimento nº 205/2021 do Conselho Federal da OAB. Este site não utiliza cookies nem coleta dados pessoais.</p>
+    <p>© 2026 Rodrigo Plácido. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
